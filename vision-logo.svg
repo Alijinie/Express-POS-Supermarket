@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Vision Cosmetics">
+  <defs>
+    <linearGradient id="vcGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e11d48"/>
+      <stop offset="1" stop-color="#a21caf"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#vcGradient)"/>
+  <path d="M15 17h9.2l7.8 20.4L39.8 17H49L36.4 49h-8.8L15 17z" fill="#fff"/>
+  <path d="M47 11.5l1.5 3.8 3.8 1.5-3.8 1.5-1.5 3.8-1.5-3.8-3.8-1.5 3.8-1.5 1.5-3.8z" fill="#fecdd3"/>
+  <circle cx="13" cy="49" r="3" fill="#fecdd3"/>
+</svg>
